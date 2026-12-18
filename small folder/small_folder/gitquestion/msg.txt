@@ -1,0 +1,5 @@
+Hello Participant!
+Welcome to Shaastra CTF 2027!!
+We are glad you are here
+Keep searching for the flag!
+All the Best :)
